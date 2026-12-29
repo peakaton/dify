@@ -56,7 +56,7 @@
   "scanner.test": "테스트",
   "scanner.testFailed": "연결 테스트를 실행하지 못했습니다.",
   "scanner.usedBy": "사용 중인 지식: {{count}}",
-  "settings.description": "작업 공간에 악성코드 검사 서비스를 한 번 연결한 다음, 각 지식의 설정에서 선택하세요.",
+  "settings.description": "워크스페이스에 악성코드 검사 서비스를 한 번 연결한 다음, 각 지식의 설정에서 선택하세요.",
   "settings.title": "파일 보안 검사",
   "type.customEndpoint": "사용자 지정 엔드포인트",
   "upload.failure.authFailed": "“{{provider}}”의 자격 증명이 유효하지 않아 {{file}} 파일이 처리되지 않았습니다. 이 스캐너를 관리하는 담당자에게 자격 증명 업데이트를 요청한 후 다시 시도하세요.",

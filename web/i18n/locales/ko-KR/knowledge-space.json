@@ -167,7 +167,7 @@
   "pagesAppearDescription": "사이트를 크롤링하여 추가될 페이지를 확인하세요.",
   "pagesAppearTitle": "페이지가 여기에 표시됩니다",
   "permission": "허가",
-  "permissionRestricted": "작업공간 권한으로 인해 이 설정을 변경할 수 없습니다.",
+  "permissionRestricted": "워크스페이스 권한으로 인해 이 설정을 변경할 수 없습니다.",
   "preview": "미리보기",
   "processingTaskState.canceled": "중단됨",
   "processingTaskState.dispatch_pending": "준비 중",

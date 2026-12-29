@@ -186,7 +186,7 @@
   "skillManagement.importDialog.invalidFile": ".zip 또는 .skill 패키지 하나를 선택하세요.",
   "skillManagement.importDialog.title": "스킬 가져오기",
   "skillManagement.importFailed": "스킬을 가져오지 못했습니다.",
-  "skillManagement.listLabel": "작업 공간 기술",
+  "skillManagement.listLabel": "워크스페이스 기술",
   "skillManagement.loadingError": "스킬을 로드하지 못했습니다.",
   "skillManagement.moreActions": "{{name}}의 추가 작업",
   "skillManagement.noDescription": "아직 설명이 없습니다",

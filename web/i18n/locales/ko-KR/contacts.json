@@ -35,7 +35,7 @@
   "directory.removalCountTitle": "연락처({{count}})를 삭제하시겠습니까?",
   "directory.removalDescription": "선택한 연락처가 이 워크스페이스에서 영구적으로 삭제됩니다. 이 작업은 취소할 수 없습니다.",
   "directory.removalFailed": "선택한 연락처를 삭제하지 못했습니다. 선택 항목은 유지됩니다.",
-  "directory.removalSingleDescription": "{{name}} 님이 이 작업 공간에서 영구적으로 삭제됩니다. 이 작업은 취소할 수 없습니다.",
+  "directory.removalSingleDescription": "{{name}} 님이 이 워크스페이스에서 영구적으로 삭제됩니다. 이 작업은 취소할 수 없습니다.",
   "directory.removalSingleFailed": "연락처를 삭제하지 못했습니다. 다시 시도하세요.",
   "directory.removalSingleTitle": "{{name}} 님을 삭제하시겠습니까?",
   "directory.removeSelected": "삭제",
